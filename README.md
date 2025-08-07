@@ -17,7 +17,8 @@ A Python console application that takes an array of integers as input, sorts it,
 python mediana.py 1 4 2 3 5 2
 ```
 
-Output: Array: [1, 4, 2, 3, 5, 2]
+**Output:**
+Array: [1, 4, 2, 3, 5, 2]
 2025-08-07 14:40:47,989 - __main__ - INFO - Displayed array: [1, 4, 2, 3, 5, 2]
 2025-08-07 14:40:47,989 - __main__ - INFO - Displayed array: [1, 4, 2, 3, 5, 2]
 2025-08-07 14:40:47,990 - __main__ - INFO - Sorted array: [1, 2, 2, 3, 4, 5]
