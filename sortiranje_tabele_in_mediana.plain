@@ -1,0 +1,21 @@
+{% include "python-console-app-template.plain", main_executable_file_name: "mediana.py" %}
+
+# "find the list median" in plain
+
+***Definitions:***
+- The Array is an array of integers receives as an input.
+
+***Functional Requirements:***
+
+- The App should be extended to receive The Array
+- Sort The Array.
+- Display The Array.
+- Display median of The Array.
+
+
+
+    ***Acceptance Tests:***
+
+   
+    - The App should exit with status code 0 indicating successful execution.
+    - The App should complete execution in under 1 second.
