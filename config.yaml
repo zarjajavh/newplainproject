@@ -1,5 +1,5 @@
-unittests-script: ../test_scripts/run_unittests_python.sh
-conformance-tests-script: ../test_scripts/run_conformance_tests_python.sh
+unittests-script: ./run_unittests_python.sh
+conformance-tests-script: ./run_conformance_tests_python.sh
 verbose: true
 copy-build: true
 copy-conformance-tests: true

@@ -1,0 +1,26 @@
+{
+    "1.1": {
+        "functional_requirement": "- Implement the entry point for The App.",
+        "folder_name": "conformance_tests/src"
+    },
+    "2.1": {
+        "functional_requirement": "- The App should be extended to receive The Array",
+        "folder_name": "conformance_tests/array"
+    },
+    "2.2": {
+        "functional_requirement": "- Sort The Array.",
+        "folder_name": "conformance_tests/array_sorting"
+    },
+    "2.3": {
+        "functional_requirement": "- Display The Array.",
+        "folder_name": "conformance_tests/array_display"
+    },
+    "2.4": {
+        "functional_requirement": "- Display median of The Array.",
+        "folder_name": "conformance_tests/array_statistics",
+        "acceptance_tests": [
+            "- The App should exit with status code 0 indicating successful execution.",
+            "- The App should complete execution in under 1 second."
+        ]
+    }
+}
