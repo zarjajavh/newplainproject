@@ -34,3 +34,7 @@ ENV/
 # OS
 .DS_Store
 Thumbs.db
+
+#build and conformance_tests folders
+build/
+conformance_tests/
